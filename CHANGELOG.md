@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/JorisJonkers-dev/stalwart-provisioner/compare/v0.4.3...v0.4.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#60](https://github.com/JorisJonkers-dev/stalwart-provisioner/issues/60)) ([67c1e4c](https://github.com/JorisJonkers-dev/stalwart-provisioner/commit/67c1e4c545d9b0129deff107f9ee8baa8549ed02))
+
 ## [0.4.3](https://github.com/JorisJonkers-dev/stalwart-provisioner/compare/v0.4.2...v0.4.3) (2026-11-13)
 
 
